@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Sharing Website</title>
+
+    <!-- Google Font (Google Technology - NOT Firebase) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🍲 Recipe Sharing Hub</h1>
+        <p>Share and explore delicious homemade recipes</p>
+    </header>
+
+    <!-- Recipe Form -->
+    <section class="form-section">
+        <h2>Add Your Recipe</h2>
+
+        <form id="recipeForm">
+            <input type="text" id="recipeName" placeholder="Recipe Name" required>
+
+            <input type="text" id="ingredients" placeholder="Ingredients (comma separated)" required>
+
+            <textarea id="steps" placeholder="Cooking Steps" rows="4" required></textarea>
+
+            <input type="file" id="image" accept="image/*" required>
+
+            <button type="submit">Share Recipe</button>
+        </form>
+    </section>
+
+    <!-- Recipe Display Section -->
+    <section class="recipes-section">
+        <h2>Shared Recipes</h2>
+        <div id="recipeList">
+            <!-- Recipes will appear here -->
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
